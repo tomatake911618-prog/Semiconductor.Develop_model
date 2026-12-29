@@ -1,1 +1,0 @@
-# Semiconductor.Develop_model
